@@ -652,3 +652,6 @@ section,
     scroll-behavior: auto;
   }
 }
+
+
+#experiences h2 { margin-bottom: 1rem; }
