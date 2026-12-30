@@ -655,3 +655,5 @@ section,
 
 
 #experiences h2 { margin-bottom: 1rem; }
+
+#experiences > h3 { margin: 3rem 0 1.25rem; font-size: clamp(1.35rem, 2vw, 1.75rem); font-weight: 400; }
